@@ -1,0 +1,19 @@
+# Passy
+
+> Passy is a private travel journal and digital passport app for iPhone. People save the places they have visited or want to visit, add photos and notes, collect a passport stamp for each visited place, and share chosen places and trips with people they know.
+
+- Platform: iPhone, iOS 18 or later. Not available on Android.
+- Price: free, including space for 20 photos. Passy Plus is an optional subscription (US$2.99 a month or US$24.99 a year) with unlimited photo space, extra passport colours and shared trips for groups of any size.
+- Privacy: places are visible only to their owner by default. No ads, no analytics in the app, no public profiles.
+- Developer: Blessing Ibhagbosoria. Contact: support@getpassy.com
+- Passy stamps and tickets are keepsakes, not official travel documents.
+
+## Pages
+
+- [Home](https://getpassy.com/): overview, screenshots and FAQ
+- [Travel journal app](https://getpassy.com/travel-journal-app): recording places, photos, notes and trips
+- [Digital travel passport](https://getpassy.com/digital-travel-passport): stamps, badges and tracking countries
+- [Travel bucket list](https://getpassy.com/travel-bucket-list): wishlist, nearby reminders and trip planning
+- [Privacy policy](https://getpassy.com/privacy)
+- [Terms of use](https://getpassy.com/terms)
+- [App Store listing](https://apps.apple.com/us/app/passy-travel-journal-stamps/id6819791001)

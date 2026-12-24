@@ -1,0 +1,9 @@
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/*
+  Cache-Control: public, max-age=604800
+
+# Email templates are not web pages.
+/emails/*
+  X-Robots-Tag: noindex
