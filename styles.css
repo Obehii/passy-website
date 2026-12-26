@@ -472,3 +472,21 @@ section[id] { scroll-margin-top: 90px; }
   .memory-card__meta { flex-wrap: nowrap; font-size: 13px; }
   .memory-card__meta .mono { display: none; }
 }
+
+/* ---------- Guide pages: words and a phone over a full photo ---------- */
+.hero--split { background: var(--ink); }
+.hero--split::before {
+  content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(to right, rgba(251, 248, 242, .97) 0%, rgba(251, 248, 242, .92) 38%, rgba(251, 248, 242, .45) 58%, rgba(251, 248, 242, 0) 74%);
+}
+.hero--split .hero__copy, .hero--split .hero__visual { position: relative; z-index: 2; }
+.hero--split .hero__photo img { object-fit: cover; }
+.hero--split .hero__phone { transform: none; box-shadow: 10px 10px 0 rgba(30, 20, 16, .35); }
+.hero--split .hero__cta .mono {
+  background: var(--cream); border: var(--line); border-radius: 99px; padding: 5px 12px; font-size: 12px;
+}
+@media (max-width: 860px) {
+  .hero--split::before {
+    background: linear-gradient(to bottom, rgba(251, 248, 242, .97) 0%, rgba(251, 248, 242, .92) 42%, rgba(251, 248, 242, .3) 62%, rgba(251, 248, 242, 0) 75%);
+  }
+}
