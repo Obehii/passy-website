@@ -376,3 +376,99 @@ section[id] { scroll-margin-top: 90px; }
 .checks dt { font-size: 17px; font-weight: 700; line-height: 1.5; }
 .checks dd { margin: 0; font-size: 16px; line-height: 1.6; text-wrap: pretty; }
 @media (max-width: 720px) { .checks > div { grid-template-columns: 1fr; } }
+
+/* ---------- Photo hero (matches the App Store screenshots) ---------- */
+.hero--photo {
+  display: block; padding: 0; background: var(--ink);
+  min-height: clamp(620px, 78vh, 820px);
+}
+.hero__photo, .hero__photo img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero__photo img { object-fit: cover; object-position: 50% 42%; }
+.hero--photo::before {
+  /* Paper fade behind the headline, like the screenshots. */
+  content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(251, 248, 242, .97) 0%, rgba(251, 248, 242, .9) 30%, rgba(251, 248, 242, .55) 48%, rgba(251, 248, 242, 0) 66%);
+}
+.hero__copy--centred {
+  position: relative; z-index: 2; align-items: center; text-align: center; gap: 22px;
+  max-width: 760px; margin: 0 auto; padding: clamp(40px, 7vw, 72px) 24px 0;
+}
+.hero__copy--centred .pill { align-self: center; }
+.hero--photo h1 { font-size: clamp(42px, 6.4vw, 76px); line-height: 1.02; }
+.hero--photo h1 .serif-accent { display: block; color: var(--brown); font-size: 1.12em; }
+.hero--photo .hero__lede { max-width: 34em; }
+.hero--photo .hero__cta { justify-content: center; }
+.hero__ink {
+  position: absolute; z-index: 2; right: clamp(12px, 6%, 72px); bottom: clamp(20px, 6%, 56px);
+  width: clamp(170px, 24vw, 300px); height: auto; pointer-events: none;
+}
+
+/* ---------- Feature bands: an app screen in a phone on a flat colour ---------- */
+.bands { display: flex; flex-direction: column; gap: 24px; }
+.band {
+  position: relative; overflow: hidden; border: var(--line); border-radius: 32px;
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: end; gap: 24px;
+  padding: clamp(32px, 5vw, 64px) clamp(28px, 5vw, 64px) 0; min-height: 520px;
+}
+.band__copy { align-self: center; display: flex; flex-direction: column; gap: 16px; padding-bottom: clamp(32px, 5vw, 64px); }
+.band__title { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(44px, 5.6vw, 68px); line-height: 1; }
+.band__phone {
+  justify-self: center; width: min(300px, 100%); height: 470px; margin-bottom: -2px;
+  border-radius: 46px 46px 0 0; border: 2px solid var(--ink); border-bottom: 0;
+  background: var(--ink); padding: 11px 11px 0; overflow: hidden;
+}
+.band__phone .shot { border-radius: 36px 36px 0 0; height: auto; }
+.band__phone .shot img { height: auto; }
+.band--flip .band__copy { order: 2; }
+.band--brown { background: var(--brown); color: var(--cream); }
+.band--brown a, .band--brown .eyebrow { color: var(--lilac); }
+.band--pink { background: var(--pink); }
+.band--lilac { background: #54409A; color: var(--cream); }
+.band--lilac a, .band--lilac .eyebrow { color: var(--pink); }
+.band .text-link { font-size: 16px; }
+@media (max-width: 760px) {
+  .band { grid-template-columns: 1fr; text-align: center; min-height: 0; }
+  .band__copy, .band--flip .band__copy { order: 0; align-items: center; padding-bottom: 0; }
+  .band__phone { height: 380px; }
+}
+
+/* ---------- Memories: a photo with a caption card ---------- */
+.memories {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: center;
+  position: relative;
+}
+.memories__photo { grid-row: 1; grid-column: 1; border: var(--line); border-radius: 32px; overflow: hidden; aspect-ratio: 4 / 5; }
+.memories__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+.memory-card {
+  grid-row: 1; grid-column: 1; align-self: end; justify-self: center; z-index: 1;
+  width: calc(100% - 48px); margin-bottom: 28px;
+  background: var(--cream); border: var(--line); border-radius: 22px; padding: 18px 22px;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.memory-card__caption { font-family: var(--serif); font-style: italic; font-size: clamp(30px, 3.4vw, 40px); line-height: 1; }
+.memory-card__meta { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--muted); }
+.memory-card__meta .mono { margin-left: auto; font-size: 13px; letter-spacing: .06em; }
+.memory-card__avatar {
+  width: 28px; height: 28px; border-radius: 50%; border: var(--line); background: #DCE8F4;
+  display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; color: var(--brown); flex: none;
+}
+.memories__copy { display: flex; flex-direction: column; gap: 16px; }
+@media (max-width: 760px) {
+  .memories { grid-template-columns: 1fr; }
+  .memories__copy { grid-row: 2; }
+  .memory-card__meta { flex-wrap: wrap; }
+  .memory-card__meta .mono { margin-left: 38px; }
+}
+.hero--photo .pill { max-width: 100%; white-space: normal; text-align: center; line-height: 1.5; }
+.hero--photo .hero__cta .mono {
+  background: var(--cream); border: var(--line); border-radius: 99px; padding: 5px 12px; font-size: 12px;
+}
+@media (max-width: 760px) {
+  .hero--photo .pill { font-size: 11px; letter-spacing: .12em; }
+  .hero--photo .hero__lede { font-size: 17px; }
+}
+.memory-card__who { flex: 1 1 auto; min-width: 0; }
+@media (max-width: 760px) {
+  .memory-card__meta { flex-wrap: nowrap; font-size: 13px; }
+  .memory-card__meta .mono { display: none; }
+}

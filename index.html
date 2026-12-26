@@ -132,26 +132,20 @@
 
   <main id="main">
 
-    <section class="hero" aria-label="Intro">
-      <div class="hero__copy">
-        <span class="pill">PRIVATE TRAVEL SCRAPBOOK</span>
-        <h1 class="h1--long">Your private <span class="serif-accent">travel</span> journal &amp; digital passport.</h1>
-        <p class="hero__lede">Passy is a private travel journal and digital passport app for iPhone. Keep track of the countries and places you've visited, collect passport stamps, save photos and memories, build a travel bucket list, and share trips with the people you love.</p>
+    <section class="hero hero--photo" aria-label="Intro">
+      <picture class="hero__photo">
+        <img src="/images/photo-hero-1400.webp" srcset="/images/photo-hero-900.webp 900w, /images/photo-hero-1400.webp 1400w, /images/photo-hero-2000.webp 2000w" sizes="(max-width: 1168px) 100vw, 1120px" width="1301" height="3000" fetchpriority="high" alt="Three friends toasting marshmallows at a beach bonfire at sunset">
+      </picture>
+      <div class="hero__copy hero__copy--centred">
+        <span class="pill">PRIVATE TRAVEL JOURNAL &amp; DIGITAL PASSPORT</span>
+        <h1>Every place you go <span class="serif-accent">gets a stamp.</span></h1>
+        <p class="hero__lede">Passy is a private travel journal and digital passport for iPhone. Save the places you've been, collect passport stamps, keep photos and memories, and share them with the people you love.</p>
         <div class="hero__cta">
           <a href="https://apps.apple.com/us/app/passy-travel-journal-stamps/id6819791001" target="_blank" rel="noopener" class="store-btn">Download Passy</a>
           <span class="mono">FREE · iPHONE</span>
         </div>
       </div>
-      <div class="hero__visual">
-        <div class="hero__stamp" aria-hidden="true">
-          <svg width="150" height="150" viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" fill="#FBF8F2" stroke="#5B3A29" stroke-width="3"/><circle cx="100" cy="100" r="80" fill="none" stroke="#5B3A29" stroke-width="1.5" stroke-dasharray="3 4"/><text x="100" y="92" text-anchor="middle" font-family="DotGothic16" font-size="20" letter-spacing="3" fill="#5B3A29">LISBON</text><text x="100" y="120" text-anchor="middle" font-family="DotGothic16" font-size="14" letter-spacing="2" fill="#7E6BB5">ENTRY ♡ 2026</text></svg>
-        </div>
-        <div class="hero__phone">
-          <div class="shot shot--rounded">
-            <img src="/images/hero-screen-840.webp" srcset="/images/hero-screen-560.webp 560w, /images/hero-screen-840.webp 840w" sizes="272px" width="840" height="1818" fetchpriority="high" alt="Passy passport screen showing a traveller&#39;s name, home base, and counts of places, cities and stamps">
-          </div>
-        </div>
-      </div>
+      <img class="hero__ink" src="/images/stamp-white-600.png" srcset="/images/stamp-white-300.png 300w, /images/stamp-white-600.png 600w" sizes="300px" width="600" height="510" alt="" aria-hidden="true">
     </section>
 
     <section id="how" class="stack">
@@ -180,27 +174,63 @@
         <span class="eyebrow">THE PASSY</span>
         <h2 class="h2">Places, stamps &amp; people.</h2>
       </div>
-      <div class="grid grid--features">
-        <div class="feature bg-lilac">
-          <span class="mono">PLACES</span>
-          <h3>Every place, kept like a keepsake.</h3>
-          <p class="lede">Save where you've been and what made it special. Add photos, notes, dates, and memories — then find it all again on your map.</p>
-          <a class="text-link" href="/travel-journal-app">See the travel journal</a>
+      <div class="bands">
+        <div class="band band--brown">
+          <div class="band__copy">
+            <span class="eyebrow">SHARE IT</span>
+            <h3 class="band__title">Post it to <br>your story</h3>
+            <p class="lede">Every new stamp makes a story-ready picture. Post where you've been, or send it to a friend in one tap.</p>
+            
+          </div>
+          <div class="band__phone">
+            <div class="shot shot--phone">
+              <img src="/images/screen-story-660.webp" srcset="/images/screen-story-440.webp 440w, /images/screen-story-660.webp 660w, /images/screen-story-880.webp 880w" sizes="300px" width="660" height="1434" loading="lazy" decoding="async" alt="A Niagara Falls stamp shared as a story, with the words Another one for the passport">
+            </div>
+          </div>
         </div>
-        <div class="feature bg-pink">
-          <span class="mono">STAMPS</span>
-          <h3>A passport that fills itself.</h3>
-          <p class="lede">Visit somewhere new and earn a stamp. Watch your passport fill up, one trip at a time.</p>
-          <a class="text-link" href="/digital-travel-passport">How passport stamps work</a>
+        <div class="band band--pink band--flip">
+          <div class="band__copy">
+            <span class="eyebrow">STAMPS</span>
+            <h3 class="band__title">Your passport <br>of places</h3>
+            <p class="lede">Every café, park and trip gets an ink stamp. Watch your passport fill up, one place at a time.</p>
+            <a class="text-link" href="/digital-travel-passport">How passport stamps work</a>
+          </div>
+          <div class="band__phone">
+            <div class="shot shot--phone">
+              <img src="/images/screen-passport-660.webp" srcset="/images/screen-passport-440.webp 440w, /images/screen-passport-660.webp 660w, /images/screen-passport-880.webp 880w" sizes="300px" width="660" height="1434" loading="lazy" decoding="async" alt="Passy passport screen with 14 places, 8 cities and 22 stamps, and a row of recent stamps">
+            </div>
+          </div>
         </div>
-        <div class="feature bg-sage">
-          <span class="mono">PEOPLE</span>
-          <h3>Your passport, together.</h3>
-          <p class="lede">Plan trips with your favourite people, share memories, and keep the moments that belong to all of you.</p>
-          <a class="text-link" href="/travel-journal-app#together">Journaling with others</a>
+        <div class="band band--lilac">
+          <div class="band__copy">
+            <span class="eyebrow">PEOPLE</span>
+            <h3 class="band__title">Share it with <br>your people</h3>
+            <p class="lede">Places you collect together, private to the two of you. Plan trips, share memories, keep the moments that belong to you both.</p>
+            <a class="text-link" href="/travel-journal-app#together">Journaling with others</a>
+          </div>
+          <div class="band__phone">
+            <div class="shot shot--phone">
+              <img src="/images/screen-people-660.webp" srcset="/images/screen-people-440.webp 440w, /images/screen-people-660.webp 660w, /images/screen-people-880.webp 880w" sizes="300px" width="660" height="1434" loading="lazy" decoding="async" alt="A shared passport for Mary and Alex, with places, trips and stamps collected together">
+            </div>
+          </div>
         </div>
       </div>
-      <p class="lede">Haven't been yet? Save it to your wishlist and keep a <a class="text-link" href="/travel-bucket-list">travel bucket list</a> right next to the places you've already stamped.</p>
+
+      <div class="memories">
+        <picture class="memories__photo">
+          <img src="/images/photo-memories-1200.webp" srcset="/images/photo-memories-800.webp 800w, /images/photo-memories-1200.webp 1200w, /images/photo-memories-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 560px" width="2250" height="3000" loading="lazy" decoding="async" alt="A group of friends cheering on rocks in front of a waterfall">
+        </picture>
+        <div class="memory-card" aria-hidden="true">
+          <p class="memory-card__caption">Made it to the falls</p>
+          <p class="memory-card__meta"><span class="memory-card__avatar">A</span><span class="memory-card__who">Added by Alex · Waterfall day trip</span><span class="mono">JUL 12, 2026</span></p>
+        </div>
+        <div class="memories__copy">
+          <span class="eyebrow">MEMORIES</span>
+          <h3 class="band__title">Keep the <br>little moments</h3>
+          <p class="lede">Add photos, notes, dates and ratings to every place, then find it all again on your map. Haven't been yet? Save it to your wishlist and keep a <a class="text-link" href="/travel-bucket-list">travel bucket list</a> right next to the places you've stamped.</p>
+          <a class="text-link" href="/travel-journal-app">See the travel journal</a>
+        </div>
+      </div>
     </section>
 
     <section id="privacy" class="privacy">
@@ -235,7 +265,7 @@
         </div>
         <div class="phone">
           <div class="shot shot--phone">
-            <img src="/images/look-3-660.webp" srcset="/images/look-3-440.webp 440w, /images/look-3-660.webp 660w, /images/look-3-880.webp 880w" sizes="218px" width="660" height="1434" loading="lazy" decoding="async" alt="A shared Our Passport in Passy, showing places, trips and stamps two people have collected together">
+            <img src="/images/look-3-660.webp" srcset="/images/look-3-440.webp 440w, /images/look-3-660.webp 660w, /images/look-3-880.webp 880w" sizes="218px" width="660" height="1434" loading="lazy" decoding="async" alt="A shared passport for Mary and Alex in Passy, showing places, trips and stamps they have collected together">
           </div>
         </div>
         <div class="phone">
