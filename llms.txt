@@ -5,6 +5,7 @@
 - Platform: iPhone, iOS 18 or later. Not available on Android.
 - Price: free, including space for 20 photos. Passy Plus is an optional subscription (US$2.99 a month or US$24.99 a year) with unlimited photo space, extra passport colours and shared trips for groups of any size.
 - Privacy: places are visible only to their owner by default. No ads, no analytics in the app, no public profiles.
+- Location: stamps are not automatic; people mark places as visited themselves. Passy does not record routes or movement history. Saved places include their map location, which is part of the optional backup. The optional Nearby wishlist feature uses the iPhone's location on the device.
 - Developer: Blessing Ibhagbosoria. Contact: support@getpassy.com
 - Passy stamps and tickets are keepsakes, not official travel documents.
 
