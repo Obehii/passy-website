@@ -394,6 +394,8 @@ section[id] { scroll-margin-top: 90px; }
   max-width: 760px; margin: 0 auto; padding: clamp(40px, 7vw, 72px) 24px 0;
 }
 .hero__copy--centred .pill { align-self: center; }
+/* The category pill is part of the h1, so the heading says what Passy is. */
+.hero h1 .pill { display: table; margin: 0 auto 22px; font-weight: 400; text-transform: uppercase; }
 .hero--photo h1 { font-size: clamp(42px, 6.4vw, 76px); line-height: 1.02; }
 .hero--photo h1 .serif-accent { display: block; color: var(--brown); font-size: 1.12em; }
 .hero--photo .hero__lede { max-width: 34em; }
@@ -423,6 +425,7 @@ section[id] { scroll-margin-top: 90px; }
 .band--brown { background: var(--brown); color: var(--cream); }
 .band--brown a, .band--brown .eyebrow { color: var(--lilac); }
 .band--pink { background: var(--pink); }
+.band--pink .eyebrow { color: var(--brown); }
 .band--lilac { background: #54409A; color: var(--cream); }
 .band--lilac a, .band--lilac .eyebrow { color: var(--pink); }
 .band .text-link { font-size: 16px; }
