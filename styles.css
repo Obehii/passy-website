@@ -490,3 +490,16 @@ section[id] { scroll-margin-top: 90px; }
     background: linear-gradient(to bottom, rgba(251, 248, 242, .97) 0%, rgba(251, 248, 242, .92) 42%, rgba(251, 248, 242, .3) 62%, rgba(251, 248, 242, 0) 75%);
   }
 }
+/* Park hero: keep the couple on the bench in view; the stamp sits over the leaves on the left. */
+.hero--photo .hero__photo img { object-position: 62% 60%; }
+.hero--photo .hero__ink { right: auto; left: clamp(12px, 5%, 64px); width: clamp(150px, 20vw, 250px); }
+.hero--photo::before {
+  background: linear-gradient(to bottom, rgba(251, 248, 242, .97) 0%, rgba(251, 248, 242, .94) 46%, rgba(251, 248, 242, .6) 60%, rgba(251, 248, 242, 0) 74%);
+}
+@media (max-width: 760px) {
+  .hero--photo { min-height: 900px; }
+  .hero--photo::before {
+    background: linear-gradient(to bottom, rgba(251, 248, 242, .97) 0%, rgba(251, 248, 242, .94) 56%, rgba(251, 248, 242, .5) 66%, rgba(251, 248, 242, 0) 76%);
+  }
+  .hero--photo .hero__ink { width: 140px; bottom: 18px; }
+}
