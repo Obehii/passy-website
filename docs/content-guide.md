@@ -75,6 +75,7 @@ Published:
 - `/blog/start-a-travel-journal-after-your-trip`: rebuilding past trips from photos, tickets and memory
 - `/blog/what-to-write-in-a-travel-journal`: 30 short prompts for people who hate writing
 - `/blog/how-to-count-countries-visited`: layovers, territories and other arguments
+- `/blog/travel-bucket-list-2027`: a short bucket list for the year, in three sizes
 
 Still to write:
 
