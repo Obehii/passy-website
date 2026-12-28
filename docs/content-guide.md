@@ -80,7 +80,7 @@ Published:
 Still to write:
 
 1. **Why I built a travel app with no followers.** Needs Blessing's own story, and can be reused for Product Hunt and pitches.
-2. **Travel journal ideas for couples.** Links to Our Passport.
+2. **Travel journal ideas for couples.** Written; goes live 11 January 2027 from the `post/couples-journal` branch.
 3. Once 1.2 is live, add the Photos import to the "after your trip" post.
 
 ## Checklist for a new page
