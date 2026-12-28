@@ -15,6 +15,7 @@
 - [Travel journal app](https://getpassy.com/travel-journal-app): recording places, photos, notes and trips
 - [Digital travel passport](https://getpassy.com/digital-travel-passport): stamps, badges and tracking countries
 - [Travel bucket list](https://getpassy.com/travel-bucket-list): wishlist, nearby reminders and trip planning
+- [Blog](https://getpassy.com/blog/): travel journal prompts, counting countries and rebuilding past trips
 - [Privacy policy](https://getpassy.com/privacy)
 - [Terms of use](https://getpassy.com/terms)
 - [App Store listing](https://apps.apple.com/us/app/passy-travel-journal-stamps/id6819791001)
