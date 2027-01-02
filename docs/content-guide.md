@@ -72,6 +72,8 @@ Started 27 December 2026. Aim for about one post a month. Posts live in `blog/`,
 
 Published:
 
+- `/blog/places-to-visit-in-portugal`: eight places, each with one thing to write down; for the January Portugal pins
+- `/blog/romantic-places-to-visit-together`: eight places for couples; for the late January pins
 - `/blog/start-a-travel-journal-after-your-trip`: rebuilding past trips from photos, tickets and memory
 - `/blog/what-to-write-in-a-travel-journal`: 30 short prompts for people who hate writing
 - `/blog/how-to-count-countries-visited`: layovers, territories and other arguments
